@@ -1,6 +1,6 @@
 # Salvaged Laptop Parts → Home Lab Builds
 
-Source: [d-rich-cloud/Salvaging-laptop-parts-for-home-lab-builds](https://github.com/d-rich-cloud/Salvaging-laptop-parts-for-home-lab-builds)
+Source: notes collected into this home-lab repository.
 
 Salvaging useful parts from a Razer Blade laptop with a damaged GPU, battery, and power input. Written while changing careers into IT.
 

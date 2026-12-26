@@ -1,6 +1,6 @@
 # Kali-Linux-raspberry-pi-build
 
-Source: [d-rich-cloud/Kali-Linux-raspberry-pi-build](https://github.com/d-rich-cloud/Kali-Linux-raspberry-pi-build)
+Source: notes collected into this home-lab repository.
 
 ## 🚀 Project Overview
 This project documents the deployment of a stable, high-performance security research environment on the Raspberry Pi 5.
